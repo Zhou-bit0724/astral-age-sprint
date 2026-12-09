@@ -551,7 +551,7 @@ def main():
            ["-i", audio, "-filter_complex", ";".join(filters),
             "-map", "[x7]", "-map", "8:a", "-c:v", "libx264", "-preset", "medium",
             "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
-            "-c:a", "aac", "-b:a", "192k", "-shortest", video])
+            "-c:a", "aac", "-b:a", "192k", "-t", "60", "-shortest", video])
     run(cmd)
     print("video:", video)
 
